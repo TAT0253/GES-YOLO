@@ -1,0 +1,6 @@
+train: E:/my_data/use/train
+val: E:/my_data/use/val
+
+nc: 1
+names:
+  0: crack
